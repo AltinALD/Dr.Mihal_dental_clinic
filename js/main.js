@@ -1,12 +1,12 @@
 /**
- * Dr. Fitore Grezda Qerimi — Main JavaScript
+ * Rident Dental Clinic — Main JS
  */
 
 (function () {
   'use strict';
 
   const config = window.SITE_CONFIG || {};
-  let currentLang = localStorage.getItem('drleka-lang') || config.defaultLang || 'en';
+  let currentLang = localStorage.getItem('rident-lang') || config.defaultLang || 'sq';
 
   function t(key) {
     const keys = key.split('.');
@@ -24,25 +24,19 @@
     return val;
   }
 
-  /* ---- i18n ---- */
   function applyLanguage(lang) {
     if (!I18N[lang]) lang = 'en';
     currentLang = lang;
-    localStorage.setItem('drleka-lang', lang);
+    localStorage.setItem('rident-lang', lang);
     document.documentElement.lang = lang;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.dataset.i18n;
-      const text = t(key);
+      const text = t(el.dataset.i18n);
       if (text) el.textContent = text;
     });
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
       el.placeholder = t(el.dataset.i18nPlaceholder);
-    });
-
-    document.querySelectorAll('[data-i18n-html]').forEach((el) => {
-      el.innerHTML = t(el.dataset.i18nHtml);
     });
 
     document.title = t('meta.title');
@@ -70,11 +64,8 @@
     if (waBtn && config.phoneRaw) {
       waBtn.href = `https://wa.me/${config.phoneRaw}?text=${msg}`;
     }
-    const tooltip = document.querySelector('.whatsapp-float__tooltip');
-    if (tooltip) tooltip.textContent = t('wa.tooltip');
   }
 
-  /* ---- Populate dynamic content from config ---- */
   function initConfig() {
     document.querySelectorAll('[data-config]').forEach((el) => {
       const key = el.dataset.config;
@@ -106,7 +97,6 @@
     }
   }
 
-  /* ---- Header scroll ---- */
   function initHeader() {
     const header = document.getElementById('header');
     if (!header) return;
@@ -120,7 +110,6 @@
     onScroll();
   }
 
-  /* ---- Mobile burger menu ---- */
   function initMobileMenu() {
     const toggle = document.getElementById('menu-toggle');
     const drawer = document.getElementById('drawer');
@@ -151,7 +140,6 @@
     });
 
     overlay?.addEventListener('click', closeMenu);
-
     drawer.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', closeMenu);
     });
@@ -161,7 +149,6 @@
     });
   }
 
-  /* ---- Scroll reveal ---- */
   function initReveal() {
     const reveals = document.querySelectorAll('.reveal');
     if (!reveals.length) return;
@@ -181,41 +168,6 @@
     reveals.forEach((el) => observer.observe(el));
   }
 
-  /* ---- Video modal ---- */
-  function initVideoModal() {
-    const modal = document.getElementById('video-modal');
-    const video = document.getElementById('modal-video');
-    const triggers = document.querySelectorAll('[data-video-trigger]');
-    const closeBtn = document.getElementById('modal-close');
-
-    if (!modal || !video) return;
-
-    const open = () => {
-      modal.classList.add('active');
-      document.body.style.overflow = 'hidden';
-      video.play().catch(() => {});
-    };
-
-    const close = () => {
-      modal.classList.remove('active');
-      if (!document.body.classList.contains('menu-open')) {
-        document.body.style.overflow = '';
-      }
-      video.pause();
-      video.currentTime = 0;
-    };
-
-    triggers.forEach((tr) => tr.addEventListener('click', open));
-    closeBtn?.addEventListener('click', close);
-    modal.addEventListener('click', (e) => {
-      if (e.target === modal) close();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal.classList.contains('active')) close();
-    });
-  }
-
-  /* ---- Booking form → WhatsApp ---- */
   function initBookingForm() {
     const form = document.getElementById('booking-form');
     const success = document.getElementById('form-success');
@@ -227,7 +179,6 @@
       const data = new FormData(form);
       const name = data.get('name')?.trim();
       const phone = data.get('phone')?.trim();
-      const email = data.get('email')?.trim();
       const service = data.get('service');
       const date = data.get('date');
       const time = data.get('time');
@@ -243,7 +194,6 @@
         '',
         `${t('booking.waName')} ${name}`,
         `${t('booking.waPhone')} ${phone}`,
-        email ? `${t('booking.waEmail')} ${email}` : '',
         `${t('booking.waService')} ${service}`,
         `${t('booking.waDate')} ${date}`,
         `${t('booking.waTime')} ${time}`,
@@ -270,15 +220,12 @@
     }
   }
 
-  /* ---- Instagram live window ---- */
   function initInstagram() {
     const frame = document.getElementById('ig-live-frame');
     const feed = document.getElementById('instagram-feed');
     if (!frame || !config.instagram) return;
 
     const { beholdWidgetId, lightWidgetUrl, snapWidgetUrl, postUrls, url, handle } = config.instagram;
-
-    const loadingHtml = `<div class="instagram__loading"><div class="instagram__spinner"></div><span data-i18n="instagram.loading">${t('instagram.loading')}</span></div>`;
 
     if (beholdWidgetId) {
       frame.innerHTML = `<div class="ig-live__behold" data-behold-id="${beholdWidgetId}"></div>`;
@@ -330,17 +277,15 @@
     }
   }
 
-  /* ---- Init ---- */
   document.addEventListener('DOMContentLoaded', () => {
     initLanguage();
     initConfig();
     initHeader();
     initMobileMenu();
     initReveal();
-    initVideoModal();
     initBookingForm();
     initInstagram();
   });
 
-  window.drlekaI18n = { t, applyLanguage };
+  window.ridentI18n = { t, applyLanguage };
 })();

@@ -1,32 +1,30 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sq">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Dr. Fitore Grezda Qerimi — Luxury cosmetic & restorative dentistry. Veneers, E-max, Zirconia prosthetics, teeth whitening. Gjakovë, Kosovo.">
-  <meta name="theme-color" content="#4a9fd4">
-  <title>Dr. Fitore Grezda Qerimi | Luxury Cosmetic Dentistry</title>
+  <meta name="description" content="Rident Dental Clinic — modern dental care. Veneers, implants, whitening. Book via WhatsApp.">
+  <meta name="theme-color" content="#1B8FD8">
+  <title>Rident Dental Clinic</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
 
   <link rel="icon" type="image/png" href="images/logo.png">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-  <!-- Drawer overlay -->
   <div class="nav-overlay" id="nav-overlay" aria-hidden="true"></div>
 
-  <!-- Header — logo + burger only -->
   <header class="header header--hero" id="header">
     <div class="container header__inner">
       <a href="#home" class="logo">
-        <img src="images/logo.png" alt="Dr. Fitore Grezda Logo" class="logo__img">
+        <img src="images/logo.png" alt="Rident" class="logo__img">
         <div class="logo__text">
-          <span class="logo__name">Dr. Fitore Grezda</span>
-          <span class="logo__tagline" data-i18n="logo.tagline">Cosmetic Dentistry</span>
+          <span class="logo__name">Rident</span>
+          <span class="logo__tagline" data-i18n="logo.tagline">Dental Clinic</span>
         </div>
       </a>
 
@@ -38,191 +36,121 @@
     </div>
   </header>
 
-  <!-- Minimal burger drawer — language + book only -->
   <aside class="drawer" id="drawer" aria-hidden="true">
     <div class="drawer__inner">
-      <p class="drawer__label" data-i18n="nav.menu">Menu</p>
       <div class="lang-switch drawer__lang" role="group" aria-label="Language">
-        <button type="button" class="lang-switch__btn active" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" class="lang-switch__btn" data-lang="sq" aria-pressed="false">SQ</button>
+        <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
+        <button type="button" class="lang-switch__btn active" data-lang="sq" aria-pressed="true">SQ</button>
       </div>
-      <a href="#booking" class="btn btn--primary drawer__book" data-i18n="nav.book">Book Now</a>
+      <a href="#booking" class="btn btn--primary drawer__book" data-i18n="nav.book">Book</a>
+      <a href="tel:38370531945" class="drawer__link" data-config="phone">070 531 945</a>
     </div>
   </aside>
 
-  <!-- Hero — doctor photo header, essentials only -->
+  <!-- Hero -->
   <section class="hero-shell" id="home">
     <div class="hero-shell__media" aria-hidden="true">
-      <img src="images/doctor.jpg" alt="" class="hero-shell__bg" loading="eager">
+      <img src="images/hero.jpg" alt="" class="hero-shell__bg" loading="eager">
       <div class="hero-shell__overlay"></div>
+      <div class="hero-shell__glow"></div>
     </div>
 
     <div class="hero-shell__body">
       <div class="container hero-shell__content reveal">
-        <h1 class="hero__title">
-          <span data-i18n="hero.title1">Your Smile,</span><br>
-          <span data-i18n="hero.title2">Our Masterpiece</span>
-        </h1>
-        <p class="hero__subtitle" data-i18n="hero.subtitle">
-          Experience world-class cosmetic and restorative dentistry with Dr. Fitore Grezda Qerimi — specializing in veneers, E-max & Zirconia prosthetics.
-        </p>
+        <p class="hero__brand">Rident</p>
+        <h1 class="hero__title" data-i18n="hero.title">Your smile, perfected.</h1>
         <div class="hero__actions">
-          <a href="#booking" class="btn btn--primary btn--glow btn--pulse">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-            <span data-i18n="hero.bookBtn">Book Appointment</span>
+          <a href="#booking" class="btn btn--primary btn--glow">
+            <span data-i18n="hero.bookBtn">Book Now</span>
           </a>
-          <a href="#services" class="btn btn--glass" data-i18n="hero.exploreBtn">Explore Services</a>
+          <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" class="btn btn--glass" data-i18n="hero.mapBtn">Find Us</a>
         </div>
       </div>
     </div>
 
-    <a href="#services" class="hero-scroll" aria-label="Scroll to services">
-      <span class="hero-scroll__text" data-i18n="hero.scrollDown">Swipe down</span>
+    <a href="#services" class="hero-scroll" aria-label="Scroll">
       <span class="hero-scroll__arrow">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
       </span>
     </a>
-
-    <svg class="hero-shell__curve" viewBox="0 0 1440 60" preserveAspectRatio="none" aria-hidden="true">
-      <path d="M0,30 C360,60 720,0 1080,30 C1260,45 1380,38 1440,30 L1440,60 L0,60 Z" fill="var(--cream)"/>
-    </svg>
   </section>
 
-  <!-- Services -->
-  <section class="section section--alt" id="services">
+  <!-- Services — titles only -->
+  <section class="section" id="services">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="services.label">What We Offer</span>
-        <h2 class="section__title" data-i18n="services.title">Signature Treatments</h2>
-        <p class="section__desc" data-i18n="services.desc">Precision-crafted dental solutions using the finest materials — for a smile that radiates confidence and luxury.</p>
+        <h2 class="section__title" data-i18n="services.title">Treatments</h2>
       </div>
 
       <div class="services__grid">
         <article class="service-card reveal">
-          <div class="service-card__icon">✨</div>
-          <h3 class="service-card__title" data-i18n="services.s1title">Resin Composite Veneers</h3>
-          <p class="service-card__subtitle" data-i18n="services.s1sub">Mbushje Estetike</p>
-          <p class="service-card__desc" data-i18n="services.s1desc">Transform your smile with ultra-thin, natural-looking composite veneers.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s1t1">Same-Day Results</span>
-            <span class="service-card__tag" data-i18n="services.s1t2">Natural Look</span>
-            <span class="service-card__tag" data-i18n="services.s1t3">Minimally Invasive</span>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c-2 0-3.5 1.5-3.5 3.5S9 10 9 12c0 3 1.5 5 3 8 1.5-3 3-5 3-8 0-2 .5-4.5.5-6.5S14 2 12 2z"/><path d="M9 7.5c-1.5.5-3 2-3 4s1 3.5 2.5 4"/><path d="M15 7.5c1.5.5 3 2 3 4s-1 3.5-2.5 4"/></svg>
           </div>
+          <h3 class="service-card__title" data-i18n="services.s1title">Veneers</h3>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">💎</div>
-          <h3 class="service-card__title" data-i18n="services.s2title">Cosmetic Dentistry</h3>
-          <p class="service-card__subtitle" data-i18n="services.s2sub">Comprehensive Smile Design</p>
-          <p class="service-card__desc" data-i18n="services.s2desc">Full smile makeovers tailored to your facial features.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s2t1">Smile Design</span>
-            <span class="service-card__tag" data-i18n="services.s2t2">Digital Planning</span>
-            <span class="service-card__tag" data-i18n="services.s2t3">Personalized</span>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg>
           </div>
+          <h3 class="service-card__title" data-i18n="services.s2title">Smile Design</h3>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">👑</div>
-          <h3 class="service-card__title" data-i18n="services.s3title">E-max & Zirconia Prosthetics</h3>
-          <p class="service-card__subtitle" data-i18n="services.s3sub">Ura Zirkoni · Premium Crowns</p>
-          <p class="service-card__desc" data-i18n="services.s3desc">State-of-the-art E-max and Zirconia crowns and bridges.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s3t1">E-max</span>
-            <span class="service-card__tag" data-i18n="services.s3t2">Zirconia</span>
-            <span class="service-card__tag" data-i18n="services.s3t3">CAD/CAM Precision</span>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg>
           </div>
+          <h3 class="service-card__title" data-i18n="services.s3title">Implants & Crowns</h3>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">🌟</div>
-          <h3 class="service-card__title" data-i18n="services.s4title">Teeth Whitening</h3>
-          <p class="service-card__subtitle" data-i18n="services.s4sub">Zbardhimi i Dhëmbëve</p>
-          <p class="service-card__desc" data-i18n="services.s4desc">Professional-grade whitening for a brilliantly luminous smile.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s4t1">Professional Grade</span>
-            <span class="service-card__tag" data-i18n="services.s4t2">Safe & Effective</span>
-            <span class="service-card__tag" data-i18n="services.s4t3">Instant Glow</span>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8L18 14z"/></svg>
           </div>
+          <h3 class="service-card__title" data-i18n="services.s4title">Whitening</h3>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">🦷</div>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 12h10M12 9v6"/></svg>
+          </div>
           <h3 class="service-card__title" data-i18n="services.s5title">Zirconia Bridges</h3>
-          <p class="service-card__subtitle" data-i18n="services.s5sub">Ura Zirkoni</p>
-          <p class="service-card__desc" data-i18n="services.s5desc">Replace missing teeth with ultra-strong zirconia bridges.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s5t1">Metal-Free</span>
-            <span class="service-card__tag" data-i18n="services.s5t2">Long-Lasting</span>
-            <span class="service-card__tag" data-i18n="services.s5t3">Natural Feel</span>
-          </div>
         </article>
 
         <article class="service-card reveal">
-          <div class="service-card__icon">🏥</div>
-          <h3 class="service-card__title" data-i18n="services.s6title">Dental Surgery</h3>
-          <p class="service-card__subtitle" data-i18n="services.s6sub">Oral & Surgical Care</p>
-          <p class="service-card__desc" data-i18n="services.s6desc">Comprehensive dental surgery with modern techniques.</p>
-          <div class="service-card__tags">
-            <span class="service-card__tag" data-i18n="services.s6t1">Modern Techniques</span>
-            <span class="service-card__tag" data-i18n="services.s6t2">Gentle Care</span>
-            <span class="service-card__tag" data-i18n="services.s6t3">Full Recovery Support</span>
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19h16M6 19V9l6-4 6 4v10"/><path d="M10 19v-5h4v5"/></svg>
           </div>
+          <h3 class="service-card__title" data-i18n="services.s6title">Surgery</h3>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- About -->
-  <section class="section" id="about">
+  <!-- About — visual + short -->
+  <section class="section section--blue" id="about">
     <div class="container about">
       <div class="about__video-wrap reveal">
         <video class="about__video" id="about-video" controls poster="images/doctor.jpg" preload="metadata">
           <source src="images/video1.mp4" type="video/mp4">
         </video>
-        <div class="about__video-overlay"></div>
       </div>
 
       <div class="about__content reveal">
-        <span class="section__label" data-i18n="about.label">Meet Your Doctor</span>
-        <h2 data-i18n="about.title">Dr. Fitore Grezda Qerimi</h2>
-        <p data-i18n="about.p1">Dentist & Dental Surgeon specializing in cosmetic and restorative dentistry.</p>
-        <p data-i18n="about.p2">Using premium materials like E-max and Zirconia, every treatment is crafted to the highest standards.</p>
-
-        <div class="about__features">
-          <div class="about__feature">
-            <div class="about__feature-icon">🎓</div>
-            <div>
-              <strong data-i18n="about.f1title">Expert Specialist</strong>
-              <span data-i18n="about.f1sub">Cosmetic & restorative dentistry focus</span>
-            </div>
-          </div>
-          <div class="about__feature">
-            <div class="about__feature-icon">💎</div>
-            <div>
-              <strong data-i18n="about.f2title">Premium Materials</strong>
-              <span data-i18n="about.f2sub">E-max, Zirconia & composite veneers</span>
-            </div>
-          </div>
-          <div class="about__feature">
-            <div class="about__feature-icon">🤝</div>
-            <div>
-              <strong data-i18n="about.f3title">Patient-Centered Care</strong>
-              <span data-i18n="about.f3sub">Personalized treatment for every smile</span>
-            </div>
-          </div>
-        </div>
+        <p class="section__label" data-i18n="about.label">About</p>
+        <h2 data-i18n="about.title">Rident Dental Clinic</h2>
+        <p data-i18n="about.p1">Modern dentistry. Clear results.</p>
+        <a href="#booking" class="btn btn--primary" data-i18n="nav.book">Book</a>
       </div>
     </div>
   </section>
 
-  <!-- Instagram Live Window -->
-  <section class="section instagram" id="instagram">
+  <!-- Instagram -->
+  <section class="section" id="instagram">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="instagram.label">Follow Our Journey</span>
-        <h2 class="section__title" data-i18n="instagram.title">Live from Instagram</h2>
-        <p class="section__desc" data-i18n="instagram.desc">Scroll through the latest posts from our clinic — updated live from @fitoregrezda.qerimi</p>
+        <h2 class="section__title" data-i18n="instagram.title">@ridentdentalclinic</h2>
       </div>
 
       <div class="ig-live reveal">
@@ -231,26 +159,21 @@
           <div class="ig-live__statusbar">
             <span>9:41</span>
             <div class="ig-live__status-icons">
-              <svg width="16" height="12" viewBox="0 0 16 12"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4.5" y="5" width="3" height="7" rx="1"/><rect x="9" y="2" width="3" height="10" rx="1"/><rect x="13" y="0" width="3" height="12" rx="1"/></svg>
-              <svg width="16" height="12" viewBox="0 0 24 18"><path d="M1 6c6-6 16-6 22 0" fill="none" stroke="currentColor" stroke-width="2"/><path d="M4 9c4-4 12-4 16 0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="14" r="2" fill="currentColor"/></svg>
-              <svg width="22" height="11" viewBox="0 0 22 11"><rect x="0" y="1" width="18" height="9" rx="2" fill="none" stroke="currentColor" stroke-width="1.2"/><rect x="2" y="3" width="12" height="5" rx="1" fill="currentColor"/><rect x="19" y="3.5" width="2.5" height="4" rx="1" fill="currentColor"/></svg>
+              <svg width="16" height="12" viewBox="0 0 16 12"><rect x="0" y="8" width="3" height="4" rx="1" fill="currentColor"/><rect x="4.5" y="5" width="3" height="7" rx="1" fill="currentColor"/><rect x="9" y="2" width="3" height="10" rx="1" fill="currentColor"/><rect x="13" y="0" width="3" height="12" rx="1" fill="currentColor"/></svg>
             </div>
           </div>
 
           <div class="ig-live__appbar">
-            <img src="images/doctor.jpg" alt="" class="ig-live__appbar-avatar" onerror="this.src='images/logo.png'">
+            <img src="images/logo.png" alt="" class="ig-live__appbar-avatar">
             <div class="ig-live__appbar-info">
-              <strong>@<span data-config="instagram.handle">fitoregrezda.qerimi</span></strong>
-              <span class="ig-live__live-dot"></span>
-              <span data-i18n="instagram.live">Live Feed</span>
+              <strong>@<span data-config="instagram.handle">ridentdentalclinic</span></strong>
             </div>
-            <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-i18n="instagram.openIg">Open</a>
+            <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-i18n="instagram.openIg">Open</a>
           </div>
 
           <div class="ig-live__screen" id="ig-live-frame">
             <div class="instagram__loading">
               <div class="instagram__spinner"></div>
-              <span data-i18n="instagram.loading">Loading latest posts…</span>
             </div>
           </div>
 
@@ -258,21 +181,10 @@
         </div>
 
         <div class="ig-live__side">
-          <div class="instagram__header-bar">
-            <div class="instagram__profile">
-              <img src="images/doctor.jpg" alt="Dr. Fitore Grezda Qerimi" class="instagram__avatar" onerror="this.src='images/logo.png'">
-              <div>
-                <div class="instagram__handle">@<span data-config="instagram.handle">fitoregrezda.qerimi</span>
-                  <span data-i18n="instagram.role">General Dentist</span>
-                </div>
-              </div>
-            </div>
-            <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-              <span data-i18n="instagram.follow">Follow on Instagram</span>
-            </a>
-          </div>
-          <p class="ig-live__hint" data-i18n="instagram.desc">Scroll through the latest posts from our clinic.</p>
+          <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <span data-i18n="instagram.follow">Follow</span>
+          </a>
         </div>
       </div>
 
@@ -284,166 +196,104 @@
   <section class="section booking" id="booking">
     <div class="container">
       <div class="section__header reveal">
-        <span class="section__label" data-i18n="booking.label">Schedule a Visit</span>
-        <h2 class="section__title" data-i18n="booking.title">Book Your Appointment</h2>
-        <p class="section__desc" data-i18n="booking.desc">Take the first step toward your dream smile. Fill in the form and we'll confirm via WhatsApp.</p>
+        <h2 class="section__title" data-i18n="booking.title">Book</h2>
       </div>
 
       <div class="booking__wrapper">
         <div class="booking__info reveal">
-          <h3 data-i18n="booking.infoTitle">Let's Create Your Perfect Smile</h3>
-          <p data-i18n="booking.infoDesc">Whether you're interested in veneers, whitening, or a full smile makeover — we're here to guide you.</p>
-
-          <div class="booking__contact-item">
-            <div class="booking__contact-icon">📞</div>
-            <div>
-              <strong data-i18n="booking.phone">Phone</strong>
-              <span><a href="tel:38349356444" data-config="phone" style="color:inherit">+383 49 356 444</a></span>
-            </div>
-          </div>
-          <div class="booking__contact-item">
-            <div class="booking__contact-icon">📍</div>
-            <div>
-              <strong data-i18n="booking.location">Location</strong>
-              <span data-config="location">Gjakovë | Kosovo</span>
-            </div>
-          </div>
-          <div class="booking__contact-item">
-            <div class="booking__contact-icon">📸</div>
-            <div>
-              <strong data-i18n="booking.instagram">Instagram</strong>
-              <span><a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" style="color:inherit">@fitoregrezda.qerimi</a></span>
-            </div>
-          </div>
-
-          <div class="booking__hours">
-            <h4 data-i18n="booking.hours">Working Hours</h4>
-            <ul>
-              <li><span data-i18n="booking.monFri">Mon – Fri</span><span data-config="workingHours.weekdays">09:00 – 18:00</span></li>
-              <li><span data-i18n="booking.saturday">Saturday</span><span data-config="workingHours.saturday">09:00 – 14:00</span></li>
-              <li><span data-i18n="booking.sunday">Sunday</span><span data-i18n="booking.closed">Closed</span></li>
-            </ul>
-          </div>
+          <a href="tel:38370531945" class="booking__contact-item">
+            <span class="booking__contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </span>
+            <span data-config="phone">070 531 945</span>
+          </a>
+          <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" class="booking__contact-item">
+            <span class="booking__contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </span>
+            <span data-i18n="booking.location">Location</span>
+          </a>
+          <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="booking__contact-item">
+            <span class="booking__contact-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            </span>
+            <span>@ridentdentalclinic</span>
+          </a>
         </div>
 
         <div class="booking__form reveal">
           <form id="booking-form">
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="name" data-i18n="booking.name">Full Name *</label>
-                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Your full name" required>
+                <label class="form__label" for="name" data-i18n="booking.name">Name *</label>
+                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Name" required>
               </div>
               <div class="form__group">
                 <label class="form__label" for="phone" data-i18n="booking.phoneLabel">Phone *</label>
-                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="+383 XX XXX XXX" required>
+                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="070 XXX XXX" required>
               </div>
-            </div>
-            <div class="form__group">
-              <label class="form__label" for="email" data-i18n="booking.email">Email</label>
-              <input class="form__input" type="email" id="email" name="email" data-i18n-placeholder="booking.emailPh" placeholder="your@email.com">
             </div>
             <div class="form__group">
               <label class="form__label" for="service" data-i18n="booking.service">Service *</label>
               <select class="form__select" id="service" name="service" required>
-                <option value="" data-i18n="booking.servicePh">Select a service</option>
-                <option value="Resin Composite Veneers" data-i18n="booking.opt1">Resin Composite Veneers</option>
-                <option value="Cosmetic Dentistry" data-i18n="booking.opt2">Cosmetic Dentistry</option>
-                <option value="E-max & Zirconia Prosthetics" data-i18n="booking.opt3">E-max & Zirconia Prosthetics</option>
-                <option value="Teeth Whitening" data-i18n="booking.opt4">Teeth Whitening</option>
+                <option value="" data-i18n="booking.servicePh">Select</option>
+                <option value="Veneers" data-i18n="booking.opt1">Veneers</option>
+                <option value="Smile Design" data-i18n="booking.opt2">Smile Design</option>
+                <option value="Implants & Crowns" data-i18n="booking.opt3">Implants & Crowns</option>
+                <option value="Teeth Whitening" data-i18n="booking.opt4">Whitening</option>
                 <option value="Zirconia Bridges" data-i18n="booking.opt5">Zirconia Bridges</option>
-                <option value="Dental Surgery" data-i18n="booking.opt6">Dental Surgery</option>
-                <option value="Consultation" data-i18n="booking.opt7">General Consultation</option>
+                <option value="Dental Surgery" data-i18n="booking.opt6">Surgery</option>
+                <option value="Consultation" data-i18n="booking.opt7">Consultation</option>
               </select>
             </div>
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="date" data-i18n="booking.date">Preferred Date *</label>
+                <label class="form__label" for="date" data-i18n="booking.date">Date *</label>
                 <input class="form__input" type="date" id="date" name="date" required>
               </div>
               <div class="form__group">
-                <label class="form__label" for="time" data-i18n="booking.time">Preferred Time *</label>
+                <label class="form__label" for="time" data-i18n="booking.time">Time *</label>
                 <input class="form__input" type="time" id="time" name="time" required>
               </div>
             </div>
             <div class="form__group">
-              <label class="form__label" for="message" data-i18n="booking.notes">Additional Notes</label>
-              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="Tell us about your goals…"></textarea>
+              <label class="form__label" for="message" data-i18n="booking.notes">Notes</label>
+              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="" rows="3"></textarea>
             </div>
             <button type="submit" class="btn btn--primary form__submit">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              <span data-i18n="booking.submit">Send via WhatsApp</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+              <span data-i18n="booking.submit">WhatsApp</span>
             </button>
           </form>
 
           <div class="form__success" id="form-success">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            <h3 data-i18n="booking.successTitle">Request Sent!</h3>
-            <p data-i18n="booking.successDesc">Your appointment request has been sent via WhatsApp.</p>
+            <h3 data-i18n="booking.successTitle">Sent!</h3>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer__grid">
-        <div class="footer__brand">
-          <div class="footer__logo">
-            <img src="images/logo.png" alt="Logo">
-            <span>Dr. Fitore Grezda</span>
-          </div>
-          <p data-i18n="footer.desc">Luxury cosmetic & restorative dentistry.</p>
-        </div>
-        <div>
-          <h4 data-i18n="footer.quickLinks">Quick Links</h4>
-          <ul class="footer__links">
-            <li><a href="#services" data-i18n="nav.services">Services</a></li>
-            <li><a href="#about" data-i18n="nav.about">About</a></li>
-            <li><a href="#instagram" data-i18n="nav.gallery">Gallery</a></li>
-            <li><a href="#booking" data-i18n="nav.book">Book Now</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4 data-i18n="footer.contact">Contact</h4>
-          <ul class="footer__links">
-            <li><a href="tel:38349356444" data-config="phone">+383 49 356 444</a></li>
-            <li><a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener">@fitoregrezda.qerimi</a></li>
-            <li><a href="https://wa.me/38349356444" target="_blank" rel="noopener">WhatsApp</a></li>
-          </ul>
-        </div>
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="images/logo.png" alt="Rident" width="40" height="40">
+        <span>Rident</span>
       </div>
-      <div class="footer__bottom">
-        <span data-i18n="footer.rights">© 2026 Dr. Fitore Grezda Qerimi. All rights reserved.</span>
-        <div class="footer__social">
-          <a href="https://www.instagram.com/fitoregrezda.qerimi/" target="_blank" rel="noopener" aria-label="Instagram">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-          </a>
-          <a href="https://wa.me/38349356444" target="_blank" rel="noopener" aria-label="WhatsApp">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          </a>
-        </div>
+      <div class="footer__links">
+        <a href="tel:38370531945" data-config="phone">070 531 945</a>
+        <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" data-i18n="booking.location">Location</a>
+        <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener">Instagram</a>
       </div>
+      <p class="footer__copy" data-i18n="footer.rights">© 2026 Rident Dental Clinic</p>
     </div>
   </footer>
 
-  <!-- WhatsApp Float -->
   <div class="whatsapp-float">
-    <span class="whatsapp-float__tooltip" data-i18n="wa.tooltip">Chat with us on WhatsApp</span>
-    <a href="https://wa.me/38349356444" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
+    <a href="https://wa.me/38370531945" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
       <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
-  </div>
-
-  <!-- Video Modal -->
-  <div class="modal" id="video-modal">
-    <div class="modal__content">
-      <button class="modal__close" id="modal-close" aria-label="Close">&times;</button>
-      <video class="modal__video" id="modal-video" controls>
-        <source src="images/video1.mp4" type="video/mp4">
-      </video>
-    </div>
   </div>
 
   <script src="js/config.js"></script>
