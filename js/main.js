@@ -1,5 +1,5 @@
 /**
- * Dr. Lekë Grezda — Main JavaScript
+ * Dr. Fitore Grezda Qerimi — Main JavaScript
  */
 
 (function () {

@@ -5,7 +5,7 @@ Place your media files here:
 | File | Description |
 |------|-------------|
 | `logo.png` | Brand logo (already included) |
-| `doctor.jpg` | Professional photo of Dr. Grezda (hero background + portrait) |
+| `doctor.jpg` | Professional photo of Dr. Fitore Grezda Qerimi (hero background + portrait) |
 | `clinic.jpg` | Optional clinic/dental office photo (hero accent layer) |
 | `video1.mp4` | Clinic showcase / promotional video |
 

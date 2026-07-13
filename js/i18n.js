@@ -1,11 +1,11 @@
 /**
- * Dr. Lekë Grezda — English & Albanian translations
+ * Dr. Fitore Grezda Qerimi — English & Albanian translations
  */
 const I18N = {
   en: {
     meta: {
-      title: 'Dr. Lekë Grezda | Luxury Cosmetic Dentistry',
-      description: 'Dr. Lekë Grezda — Luxury cosmetic & restorative dentistry. Veneers, E-max, Zirconia prosthetics, teeth whitening.',
+      title: 'Dr. Fitore Grezda Qerimi | Luxury Cosmetic Dentistry',
+      description: 'Dr. Fitore Grezda Qerimi — Luxury cosmetic & restorative dentistry. Veneers, E-max, Zirconia prosthetics, teeth whitening. Gjakovë, Kosovo.',
     },
     nav: {
       services: 'Services',
@@ -19,7 +19,7 @@ const I18N = {
       badge: 'Premium Dental Care',
       title1: 'Your Smile,',
       title2: 'Our Masterpiece',
-      subtitle: 'Experience world-class cosmetic and restorative dentistry with Dr. Lekë Grezda — specializing in veneers, E-max & Zirconia prosthetics.',
+      subtitle: 'Experience world-class cosmetic and restorative dentistry with Dr. Fitore Grezda Qerimi — specializing in veneers, E-max & Zirconia prosthetics.',
       bookBtn: 'Book Appointment',
       exploreBtn: 'Explore Services',
       scrollDown: 'Swipe down',
@@ -33,10 +33,10 @@ const I18N = {
       videoSub: 'See the luxury experience',
       floatTitle: '✦ E-max & Zirconia',
       floatSub: 'Premium materials only',
-      frameTitle: 'Dr. Lekë Grezda',
+      frameTitle: 'Dr. Fitore Grezda',
       frameRole: 'Cosmetic & Restorative',
       miniLabel: 'Luxury Clinic',
-      miniValue: 'Kosovo',
+      miniValue: 'Gjakovë',
       strip1: '✦ Exclusive Clinic',
       strip2: 'E-max Prosthetics',
       strip3: 'Zirconia Crowns',
@@ -75,8 +75,8 @@ const I18N = {
     },
     about: {
       label: 'Meet Your Doctor',
-      title: 'Dr. Lekë Grezda',
-      p1: 'Dentist & Dental Surgeon specializing in cosmetic and restorative dentistry. With a passion for creating beautiful, healthy smiles, Dr. Grezda combines artistic vision with cutting-edge dental technology.',
+      title: 'Dr. Fitore Grezda Qerimi',
+      p1: 'General Dentist specializing in cosmetic and restorative dentistry. With a passion for creating beautiful, healthy smiles, Dr. Fitore Grezda Qerimi combines artistic vision with cutting-edge dental technology.',
       p2: 'Using premium materials like E-max and Zirconia, every treatment is crafted to the highest standards — because your smile deserves nothing less than perfection.',
       f1title: 'Expert Specialist',
       f1sub: 'Cosmetic & restorative dentistry focus',
@@ -88,8 +88,8 @@ const I18N = {
     instagram: {
       label: 'Follow Our Journey',
       title: 'Live from Instagram',
-      desc: 'Scroll through the latest posts from our clinic — updated live from @dr.lekegrezda',
-      role: 'Dentist & Dental Surgery',
+      desc: 'Scroll through the latest posts from our clinic — updated live from @fitoregrezda.qerimi',
+      role: 'General Dentist',
       follow: 'Follow on Instagram',
       live: 'Live Feed',
       loading: 'Loading latest posts…',
@@ -145,11 +145,11 @@ const I18N = {
       desc: 'Luxury cosmetic & restorative dentistry. Crafting confident smiles with E-max, Zirconia, and composite veneers.',
       quickLinks: 'Quick Links',
       contact: 'Contact',
-      rights: '© 2026 Dr. Lekë Grezda. All rights reserved.',
+      rights: '© 2026 Dr. Fitore Grezda Qerimi. All rights reserved.',
     },
     wa: {
       tooltip: 'Chat with us on WhatsApp',
-      defaultMsg: 'Hello Dr. Grezda, I would like to book an appointment.',
+      defaultMsg: 'Hello Dr. Fitore, I would like to book an appointment.',
     },
     logo: {
       tagline: 'Cosmetic Dentistry',
@@ -158,8 +158,8 @@ const I18N = {
 
   sq: {
     meta: {
-      title: 'Dr. Lekë Grezda | Stomatologji Estetike Luksoze',
-      description: 'Dr. Lekë Grezda — Stomatologji estetike dhe restauruese luksoze. Faseta, E-max, protetikë Zirkoni, zbardhimi i dhëmbëve.',
+      title: 'Dr. Fitore Grezda Qerimi | Stomatologji Estetike Luksoze',
+      description: 'Dr. Fitore Grezda Qerimi — Stomatologji estetike dhe restauruese luksoze. Faseta, E-max, protetikë Zirkoni, zbardhimi i dhëmbëve. Gjakovë, Kosovë.',
     },
     nav: {
       services: 'Shërbimet',
@@ -173,7 +173,7 @@ const I18N = {
       badge: 'Kujdes Premium Dentar',
       title1: 'Buzëqeshja Juaj,',
       title2: 'Masterpiece-i Ynë',
-      subtitle: 'Përjetoni stomatologji estetike dhe restauruese të klasit botëror me Dr. Lekë Grezda — specialist për faseta, E-max dhe protetikë Zirkoni.',
+      subtitle: 'Përjetoni stomatologji estetike dhe restauruese të klasit botëror me Dr. Fitore Grezda Qerimi — specialist për faseta, E-max dhe protetikë Zirkoni.',
       bookBtn: 'Rezervo Termin',
       exploreBtn: 'Shiko Shërbimet',
       scrollDown: 'Rrëshqit poshtë',
@@ -187,10 +187,10 @@ const I18N = {
       videoSub: 'Përjetoni luksin',
       floatTitle: '✦ E-max & Zirkoni',
       floatSub: 'Vetëm materiale premium',
-      frameTitle: 'Dr. Lekë Grezda',
+      frameTitle: 'Dr. Fitore Grezda',
       frameRole: 'Estetike & Restauruese',
       miniLabel: 'Klinikë Luksoze',
-      miniValue: 'Kosovë',
+      miniValue: 'Gjakovë',
       strip1: '✦ Klinikë Ekskluzive',
       strip2: 'Protetikë E-max',
       strip3: 'Kurora Zirkoni',
@@ -228,11 +228,11 @@ const I18N = {
       s6t1: 'Teknika Moderne', s6t2: 'Kujdes i Butë', s6t3: 'Mbështetje e Plotë',
     },
     about: {
-      label: 'Njihuni me Doktorin',
-      title: 'Dr. Lekë Grezda',
-      p1: 'Dentist dhe Kirurg Dentar i specializuar në stomatologji estetike dhe restauruese. Me pasion për krijimin e buzëqeshjeve të bukura dhe të shëndetshme, Dr. Grezda kombinon vizion artistik me teknologji dentare të avancuar.',
+      label: 'Njihuni me Doktoren',
+      title: 'Dr. Fitore Grezda Qerimi',
+      p1: 'Stomatologe e përgjithshme e specializuar në stomatologji estetike dhe restauruese. Me pasion për krijimin e buzëqeshjeve të bukura dhe të shëndetshme, Dr. Fitore Grezda Qerimi kombinon vizion artistik me teknologji dentare të avancuar.',
       p2: 'Duke përdorur materiale premium si E-max dhe Zirkoni, çdo trajtim punohet sipas standardeve më të larta — sepse buzëqeshja juaj meriton vetëm përsosmëri.',
-      f1title: 'Specialist Ekspert',
+      f1title: 'Specialiste Eksperte',
       f1sub: 'Fokus në stomatologji estetike & restauruese',
       f2title: 'Materiale Premium',
       f2sub: 'E-max, Zirkoni & faseta kompozite',
@@ -242,8 +242,8 @@ const I18N = {
     instagram: {
       label: 'Ndiqni Udhëtimin Tonë',
       title: 'Live nga Instagram',
-      desc: 'Shfletoni postimet më të fundit nga klinika jonë — përditësohen live nga @dr.lekegrezda',
-      role: 'Dentist dhe Kirurgji Dentare',
+      desc: 'Shfletoni postimet më të fundit nga klinika jonë — përditësohen live nga @fitoregrezda.qerimi',
+      role: 'Stomatologe e Përgjithshme',
       follow: 'Ndiq në Instagram',
       live: 'Feed Live',
       loading: 'Duke ngarkuar postimet…',
@@ -299,11 +299,11 @@ const I18N = {
       desc: 'Stomatologji estetike dhe restauruese luksoze. Buzëqeshje të sigurta me E-max, Zirkoni dhe faseta kompozite.',
       quickLinks: 'Linqe të Shpejta',
       contact: 'Kontakt',
-      rights: '© 2026 Dr. Lekë Grezda. Të gjitha të drejtat e rezervuara.',
+      rights: '© 2026 Dr. Fitore Grezda Qerimi. Të gjitha të drejtat e rezervuara.',
     },
     wa: {
       tooltip: 'Bisedoni me ne në WhatsApp',
-      defaultMsg: 'Përshëndetje Dr. Grezda, dëshiroj të rezervoj një termin.',
+      defaultMsg: 'Përshëndetje Dr. Fitore, dëshiroj të rezervoj një termin.',
     },
     logo: {
       tagline: 'Stomatologji Estetike',
