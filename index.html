@@ -1,17 +1,17 @@
 <!DOCTYPE html>
-<html lang="sq">
+<html lang="mk">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Rident Dental Clinic — modern dental care. Veneers, implants, whitening. Book via WhatsApp.">
-  <meta name="theme-color" content="#1B8FD8">
-  <title>Rident Dental Clinic</title>
+  <meta name="description" content="Стоматолошка ординација Д-р Милан Михајлов во Тетово — нов стандард во стоматологијата. Фасети, циркониумски коронки, алајнери, избелување.">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Д-р Милан | Стоматолошка ординација</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="icon" type="image/svg+xml" href="images/mark.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -21,14 +21,23 @@
   <header class="header header--hero" id="header">
     <div class="container header__inner">
       <a href="#home" class="logo">
-        <img src="images/logo.png" alt="Rident" class="logo__img">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 48" fill="none"><path d="M20 2C12 2 7 8 7 16c0 6 2.5 12 5.5 18.5C15.5 41 18 46 20 46s4.5-5 7.5-11.5C30.5 28 33 22 33 16c0-8-5-14-13-14z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><path d="M14 18c1.5 4 4 7 6 10 2-3 4.5-6 6-10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </span>
         <div class="logo__text">
-          <span class="logo__name">Rident</span>
-          <span class="logo__tagline" data-i18n="logo.tagline">Dental Clinic</span>
+          <span class="logo__name">Dr. Milan</span>
+          <span class="logo__tagline" data-i18n="logo.tagline">Стоматолошка ординација</span>
         </div>
       </a>
 
-      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+      <nav class="nav-desktop" aria-label="Main">
+        <a href="#services" data-i18n="nav.services">Услуги</a>
+        <a href="#about" data-i18n="nav.about">За нас</a>
+        <a href="#contact" data-i18n="nav.contact">Контакт</a>
+        <a href="#contact" class="btn btn--primary btn--sm" data-i18n="nav.book">Закажи</a>
+      </nav>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Мени" aria-expanded="false">
         <span></span>
         <span></span>
         <span></span>
@@ -39,47 +48,52 @@
   <aside class="drawer" id="drawer" aria-hidden="true">
     <div class="drawer__inner">
       <div class="lang-switch drawer__lang" role="group" aria-label="Language">
+        <button type="button" class="lang-switch__btn active" data-lang="mk" aria-pressed="true">MK</button>
         <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false">EN</button>
-        <button type="button" class="lang-switch__btn active" data-lang="sq" aria-pressed="true">SQ</button>
       </div>
-      <a href="#booking" class="btn btn--primary drawer__book" data-i18n="nav.book">Book</a>
-      <a href="tel:38370531945" class="drawer__link" data-config="phone">070 531 945</a>
+      <a href="#services" class="drawer__nav" data-i18n="nav.services">Услуги</a>
+      <a href="#about" class="drawer__nav" data-i18n="nav.about">За нас</a>
+      <a href="#contact" class="drawer__nav" data-i18n="nav.contact">Контакт</a>
+      <a href="#contact" class="btn btn--primary drawer__book" data-i18n="nav.book">Закажи</a>
+      <a href="tel:38971555201" class="drawer__link" data-config="phone">071 555 201</a>
     </div>
   </aside>
 
   <!-- Hero -->
   <section class="hero-shell" id="home">
     <div class="hero-shell__media" aria-hidden="true">
-      <img src="images/hero.jpg" alt="" class="hero-shell__bg" loading="eager">
+      <img src="images/doctor.png" alt="" class="hero-shell__bg" loading="eager">
       <div class="hero-shell__overlay"></div>
       <div class="hero-shell__glow"></div>
     </div>
 
     <div class="hero-shell__body">
       <div class="container hero-shell__content reveal">
-        <p class="hero__brand">Rident</p>
-        <h1 class="hero__title" data-i18n="hero.title">Your smile, perfected.</h1>
+        <p class="hero__brand">Dr. Milan</p>
+        <h1 class="hero__title" data-i18n="hero.title">Нов стандард во стоматологијата.</h1>
+        <p class="hero__subtitle" data-i18n="hero.subtitle">Естетика, прецизност и грижа во Тетово.</p>
         <div class="hero__actions">
-          <a href="#booking" class="btn btn--primary btn--glow">
-            <span data-i18n="hero.bookBtn">Book Now</span>
+          <a href="#contact" class="btn btn--primary btn--glow">
+            <span data-i18n="hero.bookBtn">Закажи термин</span>
           </a>
-          <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" class="btn btn--glass" data-i18n="hero.mapBtn">Find Us</a>
+          <a href="#contact" class="btn btn--glass" data-i18n="hero.mapBtn">Локација</a>
         </div>
       </div>
     </div>
 
-    <a href="#services" class="hero-scroll" aria-label="Scroll">
+    <a href="#services" class="hero-scroll" aria-label="Надолу">
       <span class="hero-scroll__arrow">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
       </span>
     </a>
   </section>
 
-  <!-- Services — titles only -->
+  <!-- Services -->
   <section class="section" id="services">
     <div class="container">
       <div class="section__header reveal">
-        <h2 class="section__title" data-i18n="services.title">Treatments</h2>
+        <h2 class="section__title" data-i18n="services.title">Нашите услуги</h2>
+        <p class="section__subtitle" data-i18n="services.subtitle">Комплетна стоматолошка нега — од естетика до ортодонција.</p>
       </div>
 
       <div class="services__grid">
@@ -87,61 +101,95 @@
           <div class="service-card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2c-2 0-3.5 1.5-3.5 3.5S9 10 9 12c0 3 1.5 5 3 8 1.5-3 3-5 3-8 0-2 .5-4.5.5-6.5S14 2 12 2z"/><path d="M9 7.5c-1.5.5-3 2-3 4s1 3.5 2.5 4"/><path d="M15 7.5c1.5.5 3 2 3 4s-1 3.5-2.5 4"/></svg>
           </div>
-          <h3 class="service-card__title" data-i18n="services.s1title">Veneers</h3>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M6 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/></svg>
-          </div>
-          <h3 class="service-card__title" data-i18n="services.s2title">Smile Design</h3>
-        </article>
-
-        <article class="service-card reveal">
-          <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M8 7l4-4 4 4M8 17l4 4 4-4"/></svg>
-          </div>
-          <h3 class="service-card__title" data-i18n="services.s3title">Implants & Crowns</h3>
+          <h3 class="service-card__title" data-i18n="services.s1title">Фасети</h3>
+          <p class="service-card__desc" data-i18n="services.s1desc">Природна убавина и хармонија на насмевката.</p>
         </article>
 
         <article class="service-card reveal">
           <div class="service-card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l1.5 4.5L18 9l-4.5 1.5L12 15l-1.5-4.5L6 9l4.5-1.5L12 3z"/><path d="M18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8L18 14z"/></svg>
           </div>
-          <h3 class="service-card__title" data-i18n="services.s4title">Whitening</h3>
+          <h3 class="service-card__title" data-i18n="services.s2title">Естетски реставрации</h3>
+          <p class="service-card__desc" data-i18n="services.s2desc">Обнова на форма, боја и функција на забите.</p>
         </article>
 
         <article class="service-card reveal">
           <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M7 12h10M12 9v6"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M8 14h8M9 18h6M10 21h4"/></svg>
           </div>
-          <h3 class="service-card__title" data-i18n="services.s5title">Zirconia Bridges</h3>
+          <h3 class="service-card__title" data-i18n="services.s3title">Циркониумски коронки</h3>
+          <p class="service-card__desc" data-i18n="services.s3desc">Трајни, прецизни и природно изгледни решенија.</p>
         </article>
 
         <article class="service-card reveal">
           <div class="service-card__icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 19h16M6 19V9l6-4 6 4v10"/><path d="M10 19v-5h4v5"/></svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 12c2-4 4-6 8-6s6 2 8 6c-2 4-4 6-8 6s-6-2-8-6z"/><circle cx="12" cy="12" r="2.5"/></svg>
           </div>
-          <h3 class="service-card__title" data-i18n="services.s6title">Surgery</h3>
+          <h3 class="service-card__title" data-i18n="services.s4title">Ортодонтски алајнери</h3>
+          <p class="service-card__desc" data-i18n="services.s4desc">Невидлива корекција на загризот.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l1.2 3.6L17 8l-3.8 1.4L12 13l-1.2-3.6L7 8l3.8-1.4L12 3z"/><path d="M5 15l.7 2L8 18l-2.3.7L5 21l-.7-2.3L2 18l2.3-.7L5 15z"/><path d="M19 14l.6 1.6L21 16l-1.4.6L19 18l-.6-1.4L17 16l1.4-.6L19 14z"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="services.s5title">Избелување на заби</h3>
+          <p class="service-card__desc" data-i18n="services.s5desc">Безбедно избелување за посветол осмев.</p>
+        </article>
+
+        <article class="service-card reveal">
+          <div class="service-card__icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M8 7h8M8 12h8M8 17h5"/><rect x="3" y="3" width="18" height="18" rx="3"/></svg>
+          </div>
+          <h3 class="service-card__title" data-i18n="services.s6title">Консултација</h3>
+          <p class="service-card__desc" data-i18n="services.s6desc">Прв преглед и личен план за третман.</p>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- About — visual + short -->
-  <section class="section section--blue" id="about">
+  <!-- About -->
+  <section class="section section--dark" id="about">
     <div class="container about">
-      <div class="about__video-wrap reveal">
-        <video class="about__video" id="about-video" controls poster="images/doctor.jpg" preload="metadata">
-          <source src="images/video1.mp4" type="video/mp4">
-        </video>
+      <div class="about__media reveal">
+        <div class="about__video-wrap">
+          <video class="about__video" id="about-video" controls poster="images/hero2.png" preload="metadata">
+            <source src="images/video1.mp4" type="video/mp4">
+          </video>
+        </div>
       </div>
 
       <div class="about__content reveal">
-        <p class="section__label" data-i18n="about.label">About</p>
-        <h2 data-i18n="about.title">Rident Dental Clinic</h2>
-        <p data-i18n="about.p1">Modern dentistry. Clear results.</p>
-        <a href="#booking" class="btn btn--primary" data-i18n="nav.book">Book</a>
+        <p class="section__label" data-i18n="about.label">Кои сме ние</p>
+        <h2 data-i18n="about.title">Д-р Милан Михајлов</h2>
+        <p data-i18n="about.p1">Модерен пристап, прецизна работа и грижа што се чувствува. Добредојдовте во нов стандард во стоматологијата.</p>
+
+        <div class="about__meta">
+          <div class="about__hours">
+            <p class="about__hours-title" data-i18n="about.hoursTitle">Работно време</p>
+            <ul>
+              <li><span data-i18n="about.weekdays">Пон – Пет</span> <strong>09:00 – 18:00</strong></li>
+              <li><span data-i18n="about.saturday">Сабота</span> <strong>09:00 – 14:00</strong></li>
+              <li><span data-i18n="about.sunday">Недела</span> <strong data-config-hours="sunday">Затворено</strong></li>
+            </ul>
+          </div>
+          <a href="tel:38971555201" class="about__phone">
+            <span data-config="phone">071 555 201</span>
+          </a>
+        </div>
+
+        <a href="#contact" class="btn btn--primary" data-i18n="nav.book">Закажи</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinic atmosphere -->
+  <section class="section section--clinic" id="clinic" aria-label="Ординација">
+    <div class="clinic-band">
+      <img src="images/hero.jpg" alt="Стоматолошката ординација на Д-р Милан" class="clinic-band__img" loading="lazy">
+      <div class="clinic-band__veil"></div>
+      <div class="clinic-band__caption container">
+        <p data-address>Blagoja Toska 108/2, Tetovo 1200</p>
       </div>
     </div>
   </section>
@@ -150,7 +198,7 @@
   <section class="section" id="instagram">
     <div class="container">
       <div class="section__header reveal">
-        <h2 class="section__title" data-i18n="instagram.title">@ridentdentalclinic</h2>
+        <h2 class="section__title" data-i18n="instagram.title">@drmilan.mihajlov</h2>
       </div>
 
       <div class="ig-live reveal">
@@ -164,11 +212,13 @@
           </div>
 
           <div class="ig-live__appbar">
-            <img src="images/logo.png" alt="" class="ig-live__appbar-avatar">
+            <span class="ig-live__appbar-avatar" aria-hidden="true">
+              <svg viewBox="0 0 40 48" fill="none"><path d="M20 2C12 2 7 8 7 16c0 6 2.5 12 5.5 18.5C15.5 41 18 46 20 46s4.5-5 7.5-11.5C30.5 28 33 22 33 16c0-8-5-14-13-14z" stroke="currentColor" stroke-width="2.2"/></svg>
+            </span>
             <div class="ig-live__appbar-info">
-              <strong>@<span data-config="instagram.handle">ridentdentalclinic</span></strong>
+              <strong>@<span data-config="instagram.handle">drmilan.mihajlov</span></strong>
             </div>
-            <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-i18n="instagram.openIg">Open</a>
+            <a href="https://www.instagram.com/drmilan.mihajlov/" target="_blank" rel="noopener" class="ig-live__appbar-btn" id="ig-open-btn" data-ig data-i18n="instagram.openIg">Отвори</a>
           </div>
 
           <div class="ig-live__screen" id="ig-live-frame">
@@ -181,9 +231,9 @@
         </div>
 
         <div class="ig-live__side">
-          <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow">
+          <a href="https://www.instagram.com/drmilan.mihajlov/" target="_blank" rel="noopener" class="instagram__follow" id="instagram-follow" data-ig>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            <span data-i18n="instagram.follow">Follow</span>
+            <span data-i18n="instagram.follow">Следете</span>
           </a>
         </div>
       </div>
@@ -192,83 +242,108 @@
     </div>
   </section>
 
-  <!-- Booking -->
-  <section class="section booking" id="booking">
+  <!-- Contact + Map + Form -->
+  <section class="section booking" id="contact">
     <div class="container">
       <div class="section__header reveal">
-        <h2 class="section__title" data-i18n="booking.title">Book</h2>
+        <h2 class="section__title" data-i18n="contact.title">Контакт и локација</h2>
+        <p class="section__subtitle section__subtitle--light" data-i18n="contact.subtitle">Закажете термин или посетете нè во Тетово.</p>
       </div>
 
-      <div class="booking__wrapper">
-        <div class="booking__info reveal">
-          <a href="tel:38370531945" class="booking__contact-item">
-            <span class="booking__contact-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
-            </span>
-            <span data-config="phone">070 531 945</span>
-          </a>
-          <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" class="booking__contact-item">
-            <span class="booking__contact-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-            </span>
-            <span data-i18n="booking.location">Location</span>
-          </a>
-          <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener" class="booking__contact-item">
-            <span class="booking__contact-icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
-            </span>
-            <span>@ridentdentalclinic</span>
+      <div class="contact-grid">
+        <div class="contact-details reveal">
+          <div class="contact-card">
+            <span class="contact-card__label" data-i18n="contact.addressLabel">Адреса</span>
+            <p class="contact-card__value" data-address>Blagoja Toska 108/2, Tetovo 1200</p>
+            <a href="https://maps.app.goo.gl/Q7znoqfMbXtvKMCY7" target="_blank" rel="noopener" class="contact-card__link" data-maps data-i18n="contact.openMaps">Отвори во Maps</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label" data-i18n="contact.phoneLabel">Телефон</span>
+            <a href="tel:38971555201" class="contact-card__value" data-config="phone">071 555 201</a>
+          </div>
+
+          <div class="contact-card">
+            <span class="contact-card__label" data-i18n="contact.hoursLabel">Работно време</span>
+            <ul class="contact-hours">
+              <li><span data-i18n="about.weekdays">Пон – Пет</span> <strong>09:00 – 18:00</strong></li>
+              <li><span data-i18n="about.saturday">Сабота</span> <strong>09:00 – 14:00</strong></li>
+              <li><span data-i18n="about.sunday">Недела</span> <strong data-config-hours="sunday">Затворено</strong></li>
+            </ul>
+          </div>
+
+          <a href="https://www.instagram.com/drmilan.mihajlov/" target="_blank" rel="noopener" class="contact-card contact-card--ig" data-ig>
+            <span class="contact-card__label">Instagram</span>
+            <span class="contact-card__value">@drmilan.mihajlov</span>
           </a>
         </div>
 
-        <div class="booking__form reveal">
+        <div class="contact-map reveal">
+          <iframe
+            id="maps-embed"
+            title="Dr. Milan — Blagoja Toska 108/2, Tetovo 1200"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2960.5!2d20.9798525!3d42.0115105!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1353f1494d5bf3eb%3A0x8160731da1747b6!2sDr.%20Milan%20Mihajlov%2C%20Blagoja%20Toska%20108%2F2%2C%20Tetovo%201200!5e0!3m2!1sen!2smk!4v1721140000000!5m2!1sen!2smk"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+
+      <div class="booking__panel reveal" id="booking">
+        <div class="booking__panel-head">
+          <h3 data-i18n="contact.formTitle">Закажи термин</h3>
+          <p data-i18n="contact.formHint">Испратете барање директно на WhatsApp.</p>
+        </div>
+
+        <div class="booking__form">
           <form id="booking-form">
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="name" data-i18n="booking.name">Name *</label>
-                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Name" required>
+                <label class="form__label" for="name" data-i18n="booking.name">Име *</label>
+                <input class="form__input" type="text" id="name" name="name" data-i18n-placeholder="booking.namePh" placeholder="Вашето име" required>
               </div>
               <div class="form__group">
-                <label class="form__label" for="phone" data-i18n="booking.phoneLabel">Phone *</label>
-                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="070 XXX XXX" required>
+                <label class="form__label" for="phone" data-i18n="booking.phoneLabel">Телефон *</label>
+                <input class="form__input" type="tel" id="phone" name="phone" data-i18n-placeholder="booking.phonePh" placeholder="071 XXX XXX" required>
               </div>
             </div>
             <div class="form__group">
-              <label class="form__label" for="service" data-i18n="booking.service">Service *</label>
+              <label class="form__label" for="service" data-i18n="booking.service">Услуга *</label>
               <select class="form__select" id="service" name="service" required>
-                <option value="" data-i18n="booking.servicePh">Select</option>
-                <option value="Veneers" data-i18n="booking.opt1">Veneers</option>
-                <option value="Smile Design" data-i18n="booking.opt2">Smile Design</option>
-                <option value="Implants & Crowns" data-i18n="booking.opt3">Implants & Crowns</option>
-                <option value="Teeth Whitening" data-i18n="booking.opt4">Whitening</option>
-                <option value="Zirconia Bridges" data-i18n="booking.opt5">Zirconia Bridges</option>
-                <option value="Dental Surgery" data-i18n="booking.opt6">Surgery</option>
-                <option value="Consultation" data-i18n="booking.opt7">Consultation</option>
+                <option value="" data-i18n="booking.servicePh">Изберете</option>
+                <option value="Фасети" data-i18n="booking.opt1">Фасети</option>
+                <option value="Естетски реставрации" data-i18n="booking.opt2">Естетски реставрации</option>
+                <option value="Циркониумски коронки" data-i18n="booking.opt3">Циркониумски коронки</option>
+                <option value="Ортодонтски алајнери" data-i18n="booking.opt4">Ортодонтски алајнери</option>
+                <option value="Избелување на заби" data-i18n="booking.opt5">Избелување на заби</option>
+                <option value="Консултација" data-i18n="booking.opt6">Консултација</option>
+                <option value="Друго" data-i18n="booking.opt7">Друго</option>
               </select>
             </div>
             <div class="form__row">
               <div class="form__group">
-                <label class="form__label" for="date" data-i18n="booking.date">Date *</label>
+                <label class="form__label" for="date" data-i18n="booking.date">Датум *</label>
                 <input class="form__input" type="date" id="date" name="date" required>
               </div>
               <div class="form__group">
-                <label class="form__label" for="time" data-i18n="booking.time">Time *</label>
+                <label class="form__label" for="time" data-i18n="booking.time">Време *</label>
                 <input class="form__input" type="time" id="time" name="time" required>
               </div>
             </div>
             <div class="form__group">
-              <label class="form__label" for="message" data-i18n="booking.notes">Notes</label>
-              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="" rows="3"></textarea>
+              <label class="form__label" for="message" data-i18n="booking.notes">Белешки</label>
+              <textarea class="form__textarea" id="message" name="message" data-i18n-placeholder="booking.notesPh" placeholder="Дополнителни информации…" rows="3"></textarea>
             </div>
             <button type="submit" class="btn btn--primary form__submit">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-              <span data-i18n="booking.submit">WhatsApp</span>
+              <span data-i18n="booking.submit">Испрати на WhatsApp</span>
             </button>
           </form>
 
           <div class="form__success" id="form-success">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-            <h3 data-i18n="booking.successTitle">Sent!</h3>
+            <h3 data-i18n="booking.successTitle">Испратено!</h3>
           </div>
         </div>
       </div>
@@ -278,20 +353,22 @@
   <footer class="footer">
     <div class="container footer__inner">
       <div class="footer__brand">
-        <img src="images/logo.png" alt="Rident" width="40" height="40">
-        <span>Rident</span>
+        <span class="footer__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 48" fill="none"><path d="M20 2C12 2 7 8 7 16c0 6 2.5 12 5.5 18.5C15.5 41 18 46 20 46s4.5-5 7.5-11.5C30.5 28 33 22 33 16c0-8-5-14-13-14z" stroke="currentColor" stroke-width="2.2"/></svg>
+        </span>
+        <span>Dr. Milan</span>
       </div>
       <div class="footer__links">
-        <a href="tel:38370531945" data-config="phone">070 531 945</a>
-        <a href="https://maps.app.goo.gl/M3RALunNPANZewSQ8" target="_blank" rel="noopener" data-i18n="booking.location">Location</a>
-        <a href="https://www.instagram.com/ridentdentalclinic/" target="_blank" rel="noopener">Instagram</a>
+        <a href="tel:38971555201" data-config="phone">071 555 201</a>
+        <a href="https://maps.app.goo.gl/Q7znoqfMbXtvKMCY7" target="_blank" rel="noopener" data-maps data-i18n="booking.location">Локација</a>
+        <a href="https://www.instagram.com/drmilan.mihajlov/" target="_blank" rel="noopener" data-ig>Instagram</a>
       </div>
-      <p class="footer__copy" data-i18n="footer.rights">© 2026 Rident Dental Clinic</p>
+      <p class="footer__copy" data-i18n="footer.rights">© 2026 Д-р Милан | Стоматолошка ординација — Тетово</p>
     </div>
   </footer>
 
   <div class="whatsapp-float">
-    <a href="https://wa.me/38370531945" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
+    <a href="https://wa.me/38971555201" target="_blank" rel="noopener" class="whatsapp-float__btn" id="whatsapp-btn" aria-label="WhatsApp">
       <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     </a>
   </div>

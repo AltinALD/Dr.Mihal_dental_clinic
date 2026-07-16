@@ -1,12 +1,13 @@
 /**
- * Rident Dental Clinic — Main JS
+ * Dr. Milan Dental Clinic — Main JS
  */
 
 (function () {
   'use strict';
 
   const config = window.SITE_CONFIG || {};
-  let currentLang = localStorage.getItem('rident-lang') || config.defaultLang || 'sq';
+  const LANG_KEY = 'drmilan-lang';
+  let currentLang = localStorage.getItem(LANG_KEY) || config.defaultLang || 'mk';
 
   function t(key) {
     const keys = key.split('.');
@@ -15,7 +16,7 @@
       val = val?.[k];
     }
     if (val === undefined) {
-      let fallback = I18N.en;
+      let fallback = I18N.mk || I18N.en;
       for (const k of keys) {
         fallback = fallback?.[k];
       }
@@ -25,9 +26,9 @@
   }
 
   function applyLanguage(lang) {
-    if (!I18N[lang]) lang = 'en';
+    if (!I18N[lang]) lang = 'mk';
     currentLang = lang;
-    localStorage.setItem('rident-lang', lang);
+    localStorage.setItem(LANG_KEY, lang);
     document.documentElement.lang = lang;
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -37,6 +38,16 @@
 
     document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
       el.placeholder = t(el.dataset.i18nPlaceholder);
+    });
+
+    const address = lang === 'en' ? config.addressEn || config.address : config.address;
+    document.querySelectorAll('[data-address]').forEach((el) => {
+      if (address) el.textContent = address;
+    });
+
+    const sundayClosed = lang === 'en' ? 'Closed' : (config.workingHours?.sunday || 'Затворено');
+    document.querySelectorAll('[data-config-hours="sunday"]').forEach((el) => {
+      el.textContent = sundayClosed;
     });
 
     document.title = t('meta.title');
@@ -86,6 +97,16 @@
       }
     });
 
+    const mapsLinks = document.querySelectorAll('[data-maps]');
+    mapsLinks.forEach((el) => {
+      if (config.mapsUrl) el.href = config.mapsUrl;
+    });
+
+    const igLinks = document.querySelectorAll('[data-ig]');
+    igLinks.forEach((el) => {
+      if (config.instagram?.url) el.href = config.instagram.url;
+    });
+
     const igFollow = document.getElementById('instagram-follow');
     if (igFollow && config.instagram?.url) {
       igFollow.href = config.instagram.url;
@@ -95,6 +116,15 @@
     if (igOpenBtn && config.instagram?.url) {
       igOpenBtn.href = config.instagram.url;
     }
+
+    const mapsEmbed = document.getElementById('maps-embed');
+    if (mapsEmbed && config.mapsEmbed) {
+      mapsEmbed.src = config.mapsEmbed;
+    }
+
+    document.querySelectorAll('[data-address]').forEach((el) => {
+      if (config.address) el.textContent = config.address;
+    });
   }
 
   function initHeader() {
@@ -287,5 +317,5 @@
     initInstagram();
   });
 
-  window.ridentI18n = { t, applyLanguage };
+  window.drmilanI18n = { t, applyLanguage };
 })();
